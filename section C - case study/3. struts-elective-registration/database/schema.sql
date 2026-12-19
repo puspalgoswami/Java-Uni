@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS college_db;
+USE college_db;
+
+CREATE TABLE IF NOT EXISTS elective_registration (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    student_name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    registered_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

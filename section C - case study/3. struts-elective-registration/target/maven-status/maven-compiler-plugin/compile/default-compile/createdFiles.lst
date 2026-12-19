@@ -1,0 +1,4 @@
+com\college\registration\form\RegistrationForm.class
+com\college\registration\dao\RegistrationDAO.class
+com\college\registration\dao\DBUtil.class
+com\college\registration\action\RegistrationAction.class
